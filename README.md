@@ -35,7 +35,7 @@ Schéma en étoile : Ventes (table de faits) reliée à Produits et Villes (rela
 | Bénéfice cumulé | Cumul depuis le début de l'année (TOTALYTD) |
 
 ## Aperçu du tableau de bord
-![Dashboard](dashboard_page1.png)
+![Dashboard](dashboard_v2.png)
 
 ## Premiers résultats
 - Produit le plus rentable : Ordinateur Portable
@@ -46,7 +46,7 @@ Schéma en étoile : Ventes (table de faits) reliée à Produits et Villes (rela
 - [x] Nettoyage des données (Power Query)
 - [x] Modélisation
 - [x] Mesures DAX
-- [ ] Design du rapport et recommandations
+- [x] Design du rapport et recommandations
 - [ ] Source SQL
 - [ ] Analyse Python
 - [ ] Publication
