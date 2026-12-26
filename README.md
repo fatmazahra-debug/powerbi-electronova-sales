@@ -11,8 +11,16 @@ Données fictives créées pour l'entraînement (fichier `projet_electronova_don
 Feuilles : Ventes (brutes), Produits, Villes.
 
 ## Étapes prévues
-- [ ] Nettoyage des données (Power Query)
-- [ ] Modélisation (relations entre tables)
-- [ ] Mesures DAX
+- [x] Nettoyage des données (Power Query)
+- [x] Modélisation (relations entre tables)
+- [x] Mesures DAX
 - [ ] Rapport interactif
-- [ ] Publication
+- [ ]Publication
+  
+## Aperçu du tableau de bord
+![Dashboard](dashboard_page1.png)
+
+## Premiers résultats
+- Produit le plus rentable : Ordinateur Portable
+- Meilleur mois : février
+- Meilleure ville : Dijon
