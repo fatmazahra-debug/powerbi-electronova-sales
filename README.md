@@ -50,5 +50,4 @@ Schéma en étoile : Ventes (table de faits) reliée à Produits et Villes (rela
 - [ ] Source SQL
 - [ ] Analyse Python
 - [ ] Publication
-- Meilleur mois : février
-- Meilleure ville : Dijon
+
