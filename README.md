@@ -47,7 +47,8 @@ Schéma en étoile : Ventes (table de faits) reliée à Produits et Villes (rela
 - [x] Modélisation
 - [x] Mesures DAX
 - [x] Design du rapport et recommandations
-- [ ] Source SQL
-- [ ] Analyse Python
-- [ ] Publication
+- [x] Source SQL (SQLite & requêtes analytiques)
+- [x] Analyse Python (Pandas & Matplotlib)
+- [x] Publication
+
 
