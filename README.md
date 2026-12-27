@@ -37,6 +37,12 @@ Schéma en étoile : Ventes (table de faits) reliée à Produits et Villes (rela
 ## Aperçu du tableau de bord
 ![Dashboard](dashboard_v2.png)
 
+## Analyse SQL & Python
+Extraction des données via **SQLite** (CTEs, Window Functions `LAG`) et visualisation avec **Python (Pandas & Matplotlib)** :
+
+![Analyse Python](analyse_python.png)
+
+
 ## Premiers résultats
 - Produit le plus rentable : Ordinateur Portable
 - Meilleur mois : février
