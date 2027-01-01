@@ -1,7 +1,5 @@
 # ElectroNova : analyse des ventes avec Power BI
 
-Projet en cours (In progress).
-
 ## Objectif
 Identifier quels produits et quelles villes génèrent le plus de bénéfices
 pour un magasin d'électronique en France.
@@ -56,5 +54,10 @@ Extraction des données via **SQLite** (CTEs, Window Functions `LAG`) et visuali
 - [x] Source SQL (SQLite & requêtes analytiques)
 - [x] Analyse Python (Pandas & Matplotlib)
 - [x] Publication
+
+## Recommandations Stratégiques
+1. **Concentration sur les produits phares :** Maintenir les stocks et renforcer le marketing sur les **Ordinateurs Portables** et **Smartphones**, qui génèrent à eux seuls près de **60 %** du bénéfice total.
+2. **Analyse de la baisse de septembre (-59 %) :** Investiguer les causes du recul marqué des ventes en septembre (rupture de stock ou baisse saisonnière) et lancer des offres promotionnelles ciblées dès fin août pour stabiliser le chiffre d'affaires.
+3. **Plan d'action pour Marseille et Nantes :** Reproduire les bonnes pratiques commerciales de **Dijon** (ville la plus rentable) afin de dynamiser les ventes dans les villes moins performantes comme **Marseille** et **Nantes**.
 
 
